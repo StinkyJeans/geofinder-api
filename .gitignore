@@ -1,0 +1,11 @@
+# env files
+.env
+.env.*
+
+# dependencies
+node_modules/
+
+# misc
+.DS_Store
+*.log
+*.sql
